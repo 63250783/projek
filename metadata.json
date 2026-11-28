@@ -1,0 +1,6 @@
+{
+  "name": "SIA PT Sinar Mulya Teknika",
+  "description": "Sistem Informasi Akuntansi terintegrasi PT Sinar Mulya Teknika untuk pengelolaan pembelian, persediaan, produksi process costing, penjualan Shopee & WhatsApp, jurnal otomatis, dan laporan keuangan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
